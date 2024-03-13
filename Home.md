@@ -13,6 +13,8 @@ Welcome to the Kriti wiki!
 ![Rig](https://github.com/KritikaKishore24/Kriti/assets/163305104/cc9d49ce-95a5-4ebd-9ca0-d852b9834a72)
 
 [kritikakishorepimr1820@gmail.com](mailto:kritikakishorepimr1820@gmail.com)
-
-
-
+<div align="left">
+              <a href="https://www.youtube,com/watch?v=mJ-qvsxPHpY">
+                   <img src="https://img.youtube.com/vi/mJ-qvsxPHpY/o,jpg"style="width:100%;">
+             </a>
+     </div>
