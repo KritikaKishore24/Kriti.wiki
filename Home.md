@@ -1,6 +1,9 @@
 Welcome to the Kriti wiki!
 
 # Heading 1
+#Table of Contents
+1. [My Topic Title](#My-Topic-Title)
+2. [My Topic Subtitle](#My-topic-subtitle)
 ## API Documentation 
 | API | Documentation | Strategy |
 --- | --- | ---
