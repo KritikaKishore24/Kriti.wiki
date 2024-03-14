@@ -15,7 +15,7 @@ Welcome to the Kriti wiki!
 [kritikakishorepimr1820@gmail.com](mailto:kritikakishorepimr1820@gmail.com)
 
 <div align="left">
-              <a href="https://www.youtube.com/watch?v=tRScKDcYxlk">
-                   <img src="https://img.youtube.com/vi/tRScKDcYxlk/o.jpg,jpg"style="width:100%;">
+              <a href="https://www.youtube.com/watch?v=tRScKDcYxlk&list=RDMMtRScKDcYxlk&start_radio=1">
+                   <img src="https://img.youtube.com/vi/tRScKDcYxlk&list=RDMMtRScKDcYxlk&start_radio=1/o.jpg,jpg"style="width:100%;">
              </a>
      </div>
