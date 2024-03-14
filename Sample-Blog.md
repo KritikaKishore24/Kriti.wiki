@@ -3,7 +3,7 @@
 # Table of Content 
 1. [Introduction](#Introduction)
 2. [Best Indian Bloggers](#Best-Indian-Bloggers)
-3. [Criteria for being the best blogger](#criteria-for-being-best-blogger)
+3. [Criteria for being the best blogger](#criteria-for-being-the-best-blogger)
 4. [Conclusion](#Conclusion)
 
 # Introduction
@@ -21,7 +21,7 @@ Here are the best Indian bloggers, summarized in a table and sorted by the year 
 | Kritish | 2009 | Civil | More Details |
 | Yashita | 2007 | Eductation | More Details | 
 
-### Criteria for being best blogger
+### Criteria for being the best blogger
 * Only bloggers who passed the following conditions made it to the list:
 They are professional- They are serious professionals. But on the one hand, they make money from their work while on the other they help others grow with honest opinions.
 * They don't over-promote the product- They follow the famous 90-10 rule. The top Indian bloggers on the list provide more than 90 percent of valuable content that informs their readers, and then 10 percent of their content promotes some products or services. 
