@@ -1,11 +1,11 @@
 # Table of Content 
 1. [Introduction](#Introduction)
 2. [Best Indian Bloggers](#Best-Indian-Bloggers)
-3. [Criteria for being the best blogger](#Criteria-for-being-the-best-blogger)
+3. [Criteria for being the best blogger](#criteria-for-being-best-blogger)
 4. [Conclusion](#Conclusion)
 
 # Introduction
-Every other list of best or top or whatever Indian bloggers you see is actually the list of top blogs and not of the best bloggers.
+Every other list of best or top or whatever Indian bloggers you see is the list of top blogs and not of the best bloggers.
 
 Blogs are important, but it is even more important what these bloggers are doing out of their writer's block. Newcomers get inspired mostly by how their inspirations are doing. What are their earnings, and how much traffic are they getting?
 
@@ -22,5 +22,5 @@ Here are the best Indian bloggers, summarized in a table and sorted by the year 
 ### Criteria for being best blogger
 * Only bloggers who passed the following conditions made it to the list:
 They are professional- They are serious professionals. But on the one hand, they make money from their work while on the other they help others grow with honest opinions.
-* They don't over promote the product- They follow the famous 90-10 rule. The top Indian bloggers on the list provide more than 90 percent of valuable content that informs their readers, and then 10 percent of their content promotes some products or services. 
+* They don't over-promote the product- They follow the famous 90-10 rule. The top Indian bloggers on the list provide more than 90 percent of valuable content that informs their readers, and then 10 percent of their content promotes some products or services. 
 
