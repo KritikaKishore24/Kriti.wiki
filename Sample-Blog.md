@@ -30,7 +30,7 @@ They are professional- They are serious professionals. But on the one hand, they
 
 ### Conclusion 
 At the moment, this question is doubted. There used to be an era of Harsh, Anil and others, but currently, there is no-distinct winner. You might say Gaurav Tiwari is the best Indian blogger right now. ;
-[https://gauravtiwari.org/best-indian-bloggers](https://gauravtiwari.org/best-indian-bloggers) 
+[Gaurav Tiwari](https://gauravtiwari.org/best-indian-bloggers) 
 
 
 
