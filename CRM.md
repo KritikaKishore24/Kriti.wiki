@@ -1,7 +1,5 @@
 `# Intro
 Matching your customer’s expectations is a challenge. Today, being obsolete in the eyes of customers is easier than being contemporary. You just need to practice your daily business operations in ignorance. Running a business in the denial phase causes a loss of the company's credibility. So, what shall we do to remain relevant? Well! The theory of adaptability is still relevant in the age of digitalization. Businesses must adopt technologies that can enhance their relations, support them to make strategies, and streamline processes. One such software that can support them to achieve the goal is Customer Relationship Management (CRM) software. By understanding the pros and cons of CRM we can use it to satisfy the demands of customers in the best way possible. As we all know, "_A satisfied customer is the best business strategy of all"_. 
-![Rig](https://github.com/KritikaKishore24/Kriti/assets/163305104/cc9d49ce-95a5-4ebd-9ca0-d852b9834a72)
-
 
 ## What is CRM? 
 Customer Relationship Management (CRM) is a technology used by companies to manage interactions with existing and potential customers. CRM systems help organizations improve services, manage their upcoming expectations, and streamline processes. It aims to increase the overall profitability of the organization by automating customer-related activities such as sales, marketing, and customer support systems. With the CRM platform, we mean a set of essential business tools that help with contact management, sales management, sales pipeline tracking, email integration, analytics, and more. The most crucial feature of a CRM system includes the ability to customize the services according to the specific needs of different industries and businesses. It is a tool to improve business relations.
@@ -10,10 +8,12 @@ CRM system supports all lines of business, be it sales, customer services, recru
 
 ## What are the types of CRM? 
 The major function of CRM is to track the leads and deals. It adds all the information of potential leads in the database. When you strive to persuade that customer to utilize the product and make a final purchase then they convert the lead into deals. With the help of CRM, you can trace the initial interactions along with all the process that converts a lead into the final customer. 
-![Types of CRM](
 
 Now to understand more about CRM, it's crucial to understand the types of CRM software. 
 There are majorly 4 types of CRM software 
+
+![Types of CRM](https://github.com/KritikaKishore24/Kriti/blob/main/Types%20of%20CRM.png)
+
 ### 1) Operational CRM
 Apart from the standard procedure of CRM (keeping lead, and customer data), operational CRM emphasizes automation. It streamlines business procedures for better customer relationships.  
 
@@ -35,6 +35,8 @@ Now that we are aware of the types of CRM systems, let's have a look at the pros
 
 ## Pros and Cons of CRM
 Before you adapt any software in your business you must know all its pros and cons. CRM plays a vital role in the success of any business. hence we should have a clear information about it. So here are some points through which you can know more about them in a better way. 
+
+![Pros of CRM](
 
 ### 1) Personalize communication 
 Since all the data and information are available at a particular place, it becomes easy for the marketing department to personalize the services for them. Data plays a vital role in understanding the customer persona. Once you know what they want and what are their preferences you can easily customize the services based on their likes. 
@@ -59,6 +61,8 @@ If you want to improve the overall productivity of your organization then CRM is
 The best feature of CRM is that it is user-friendly. you don't need to make extra effort to know more about the product. Anyone can easily use it. Right from its inception you can start using it and can conclude as per your requirements.  
 
 ## Cons of CRM 
+
+![Cons of CRM](
 ### 1) Duplicate data 
 Having duplicate data or outdated data in the system causes a real challenge for the organization. organization must pay extra attention to clearing all the irrelevant data at a regular time interval. this consumes lots of time and resources of the organization. 
 
