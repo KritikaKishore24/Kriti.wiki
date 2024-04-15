@@ -1,6 +1,13 @@
 `# Intro
 Matching your customer’s expectations is a challenge. Today, being obsolete in the eyes of customers is easier than being contemporary. You just need to practice your daily business operations in ignorance. Running a business in the denial phase causes a loss of the company's credibility. So, what shall we do to remain relevant? Well! The theory of adaptability is still relevant in the age of digitalization. Businesses must adopt technologies that can enhance their relations, support them to make strategies, and streamline processes. One such software that can support them to achieve the goal is Customer Relationship Management (CRM) software. By understanding the pros and cons of CRM we can use it to satisfy the demands of customers in the best way possible. As we all know, "_A satisfied customer is the best business strategy of all"_. 
 
+Table of Content
+1. [What is CRM](#what-is-crm)
+2. [What are the types of CRM](#what-are-the-types-of-crm)
+3. [Pros and cons of CRM](#pros-and-cons-of-crm)
+4. [Pros of CRM](#pros-of-crm)
+4. [Cons of CRM](#cons-of-crm)
+
 ## What is CRM? 
 Customer Relationship Management (CRM) is a technology used by companies to manage interactions with existing and potential customers. CRM systems help organizations improve services, manage their upcoming expectations, and streamline processes. It aims to increase the overall profitability of the organization by automating customer-related activities such as sales, marketing, and customer support systems. With the CRM platform, we mean a set of essential business tools that help with contact management, sales management, sales pipeline tracking, email integration, analytics, and more. The most crucial feature of a CRM system includes the ability to customize the services according to the specific needs of different industries and businesses. It is a tool to improve business relations.
 
@@ -35,7 +42,7 @@ Now that we are aware of the types of CRM systems, let's have a look at the pros
 
 ## Pros and Cons of CRM
 Before you adapt any software in your business you must know all its pros and cons. CRM plays a vital role in the success of any business. hence we should have a clear information about it. So here are some points through which you can know more about them in a better way. 
-
+## Pros of CRM
 ![Pros of CRM](https://github.com/KritikaKishore24/Kriti/blob/main/Pros%20of%20CRM.png)
 
 ### 1) Personalize communication 
