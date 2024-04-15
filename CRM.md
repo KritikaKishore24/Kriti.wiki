@@ -79,3 +79,29 @@ Data leakage or data misuse is the biggest challenge in terms of handling CRM. O
  
 ### 3) Data entry 
 Manually entering data is a tough job. It is a time-consuming process and demands extra precautions. Accurate data entry is important for the CRM system to give correct results. Hence, any sort of mistake can cause a huge loss for the organization. Apart from this, all the data entry needs to be completed in a go. Breaking the flow may cause a lack of information. 
+
+## FAQs
+### 1) How much does a CRM cost? 
+The cost of CRM varies depending on the number of users with access to the system. Also based on the features and type of CRM you selected, the cost varies. For small businesses, the cost is less, but for enterprise level, the plan may require a custom quote. 
+
+### 2)What are the key features of CRM? 
+Different type of CRM offers different types of features. However if while considering the CRM, one must focus on the following factors:-
+* Workflow automation 
+* Scalability 
+* USer-friendliness 
+* Lead management 
+* Marketing automation 
+* Ease of integration 
+* Opportunity to track customer activity
+* Data pipeline management
+* Contact management
+* Sales forecasting 
+* Campaign management
+
+### 3) How to get started with CRM? 
+Proper strategy and planning are required to get started with CRM and best utilize it in your organization. 
+* 1) Define your goal- Before implementing CRM, businesses must know what is their goal and it should be well communicated in the team. 
+* 2) Select the right platform- There are different platforms available in the market. businesses must opt for a suitable one after considering factors such as ease of use, scalability, and integrations. 
+* 3) Develop the proper infrastructure- The CRM system requires proper infrastructure to perform properly. The data and infrastructure must support the system in the best possible way.  
+
+
