@@ -1,5 +1,7 @@
 `# Intro
 Matching your customer’s expectations is a challenge. Today, being obsolete in the eyes of customers is easier than being contemporary. You just need to practice your daily business operations in ignorance. Running a business in the denial phase causes a loss of the company's credibility. So, what shall we do to remain relevant? Well! The theory of adaptability is still relevant in the age of digitalization. Businesses must adopt technologies that can enhance their relations, support them to make strategies, and streamline processes. One such software that can support them to achieve the goal is Customer Relationship Management (CRM) software. By understanding the pros and cons of CRM we can use it to satisfy the demands of customers in the best way possible. As we all know, "_A satisfied customer is the best business strategy of all"_. 
+![Rig](https://github.com/KritikaKishore24/Kriti/assets/163305104/cc9d49ce-95a5-4ebd-9ca0-d852b9834a72)
+
 
 ## What is CRM? 
 Customer Relationship Management (CRM) is a technology used by companies to manage interactions with existing and potential customers. CRM systems help organizations improve services, manage their upcoming expectations, and streamline processes. It aims to increase the overall profitability of the organization by automating customer-related activities such as sales, marketing, and customer support systems. With the CRM platform, we mean a set of essential business tools that help with contact management, sales management, sales pipeline tracking, email integration, analytics, and more. The most crucial feature of a CRM system includes the ability to customize the services according to the specific needs of different industries and businesses. It is a tool to improve business relations.
@@ -8,6 +10,7 @@ CRM system supports all lines of business, be it sales, customer services, recru
 
 ## What are the types of CRM? 
 The major function of CRM is to track the leads and deals. It adds all the information of potential leads in the database. When you strive to persuade that customer to utilize the product and make a final purchase then they convert the lead into deals. With the help of CRM, you can trace the initial interactions along with all the process that converts a lead into the final customer. 
+![Types of CRM](
 
 Now to understand more about CRM, it's crucial to understand the types of CRM software. 
 There are majorly 4 types of CRM software 
