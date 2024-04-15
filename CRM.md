@@ -8,7 +8,7 @@ Matching your customer’s expectations is a challenge. Today, being obsolete in
 4. [Pros of CRM](#pros-of-crm)
 4. [Cons of CRM](#cons-of-crm)
 5. [FAQs](#FAQs)
-6. [Final words](#Final words)
+6. [Final words](#Final-words)
 
 ## What is CRM? 
 Customer Relationship Management (CRM) is a technology used by companies to manage interactions with existing and potential customers. CRM systems help organizations improve services, manage their upcoming expectations, and streamline processes. It aims to increase the overall profitability of the organization by automating customer-related activities such as sales, marketing, and customer support systems. With the CRM platform, we mean a set of essential business tools that help with contact management, sales management, sales pipeline tracking, email integration, analytics, and more. The most crucial feature of a CRM system includes the ability to customize the services according to the specific needs of different industries and businesses. It is a tool to improve business relations.
