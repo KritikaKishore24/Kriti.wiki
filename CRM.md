@@ -62,11 +62,12 @@ The best feature of CRM is that it is user-friendly. you don't need to make extr
 
 ## Cons of CRM 
 
-![Cons of CRM](
+![Cons of CRM](https://github.com/KritikaKishore24/Kriti/blob/main/Cons%20of%20CRM.png)
+
 ### 1) Duplicate data 
 Having duplicate data or outdated data in the system causes a real challenge for the organization. organization must pay extra attention to clearing all the irrelevant data at a regular time interval. this consumes lots of time and resources of the organization. 
 
 ### 2) Security issue
-Data leakage or data misuse is the biggest challenge in terms of handling CRM. Organization must focus on important steps to ensure security related concerns. 
+Data leakage or data misuse is the biggest challenge in terms of handling CRM. Organizations must focus on important steps to ensure security-related concerns. 
 3) Data entry 
 
