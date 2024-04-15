@@ -100,8 +100,17 @@ Different type of CRM offers different types of features. However if while consi
 
 ### 3) How to get started with CRM? 
 Proper strategy and planning are required to get started with CRM and best utilize it in your organization. 
-* 1) Define your goal- Before implementing CRM, businesses must know what is their goal and it should be well communicated in the team. 
-* 2) Select the right platform- There are different platforms available in the market. businesses must opt for a suitable one after considering factors such as ease of use, scalability, and integrations. 
-* 3) Develop the proper infrastructure- The CRM system requires proper infrastructure to perform properly. The data and infrastructure must support the system in the best possible way.  
+* **1) Define your goal**- Before implementing CRM, businesses must know what is their goal and it should be well communicated in the team. 
+* **2) Select the right platform-** There are different platforms available in the market. businesses must opt for a suitable one after considering factors such as ease of use, scalability, and integrations. 
+* **3) Develop the proper infrastructure- **The CRM system requires proper infrastructure to perform properly. The data and infrastructure must support the system in the best possible way.  
 
+### 4) How is CRM different from a CMS?
+CRM enhances business operations through a sales funnel. It provides data to the entire team. whereas CMS (Content Management System) enables companies to track the content that supports customer journey. CMS manages the content of the organization. 
 
+CMS allows businesses to create and publish the blog and CRM enables them to identify how they are interacting with the blog, and how engaging it is for them, and based on it they tailor their future communication. 
+
+5) When you should invest in CRM? 
+When you no longer manage your data and leads on a spreadsheet. When the market becomes competitive you need a proper strategy to overcome the market dynamics with the right strategy.
+
+## Final words
+CRM is a tool that is meant to ease business operations. 
