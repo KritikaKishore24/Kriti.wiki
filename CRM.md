@@ -7,6 +7,8 @@ Matching your customer’s expectations is a challenge. Today, being obsolete in
 3. [Pros and cons of CRM](#pros-and-cons-of-crm)
 4. [Pros of CRM](#pros-of-crm)
 4. [Cons of CRM](#cons-of-crm)
+5. [FAQs](#FAQs)
+6. [Final words](#Final words)
 
 ## What is CRM? 
 Customer Relationship Management (CRM) is a technology used by companies to manage interactions with existing and potential customers. CRM systems help organizations improve services, manage their upcoming expectations, and streamline processes. It aims to increase the overall profitability of the organization by automating customer-related activities such as sales, marketing, and customer support systems. With the CRM platform, we mean a set of essential business tools that help with contact management, sales management, sales pipeline tracking, email integration, analytics, and more. The most crucial feature of a CRM system includes the ability to customize the services according to the specific needs of different industries and businesses. It is a tool to improve business relations.
@@ -102,14 +104,14 @@ Different type of CRM offers different types of features. However if while consi
 Proper strategy and planning are required to get started with CRM and best utilize it in your organization. 
 * **1) Define your goal**- Before implementing CRM, businesses must know what is their goal and it should be well communicated in the team. 
 * **2) Select the right platform-** There are different platforms available in the market. businesses must opt for a suitable one after considering factors such as ease of use, scalability, and integrations. 
-* **3) Develop the proper infrastructure- **The CRM system requires proper infrastructure to perform properly. The data and infrastructure must support the system in the best possible way.  
+* **3) Develop the proper infrastructure-** The The CRM system requires proper infrastructure to perform properly. The data and infrastructure must support the system in the best possible way.  
 
 ### 4) How is CRM different from a CMS?
 CRM enhances business operations through a sales funnel. It provides data to the entire team. whereas CMS (Content Management System) enables companies to track the content that supports customer journey. CMS manages the content of the organization. 
 
 CMS allows businesses to create and publish the blog and CRM enables them to identify how they are interacting with the blog, and how engaging it is for them, and based on it they tailor their future communication. 
 
-5) When you should invest in CRM? 
+### 5) When you should invest in CRM? 
 When you no longer manage your data and leads on a spreadsheet. When the market becomes competitive you need a proper strategy to overcome the market dynamics with the right strategy.
 
 ## Final words
