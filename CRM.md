@@ -82,6 +82,15 @@ Data leakage or data misuse is the biggest challenge in terms of handling CRM. O
 ### 3) Data entry 
 Manually entering data is a tough job. It is a time-consuming process and demands extra precautions. Accurate data entry is important for the CRM system to give correct results. Hence, any sort of mistake can cause a huge loss for the organization. Apart from this, all the data entry needs to be completed in a go. Breaking the flow may cause a lack of information. 
 
+### 4) Costly project
+It is a costly affair. Due to this not all sorts of businesses can afford to invest in it. Even if some large enterprises invest in it, the return on investment is not as per the expectation. Sometimes you may go at a loss. 
+
+### 5) poor usability 
+You need to upgrade yourself a regular intervals of time to understand the usability of the software. Due to this many small businesses refrain from using it. 
+
+
+
+
 ## FAQs
 ### 1) How much does a CRM cost? 
 The cost of CRM varies depending on the number of users with access to the system. Also based on the features and type of CRM you selected, the cost varies. For small businesses, the cost is less, but for enterprise level, the plan may require a custom quote. 
@@ -115,4 +124,4 @@ CMS allows businesses to create and publish the blog and CRM enables them to ide
 When you no longer manage your data and leads on a spreadsheet. When the market becomes competitive you need a proper strategy to overcome the market dynamics with the right strategy.
 
 ## Final words
-CRM is a tool that is meant to ease business operations. 
+CRM is a tool that is meant to ease business operations. By now you must be aware of the types of CRM along with its pros and cons. Now be wise while selecting the right CRM for your business. Take a step to define the future of work with the right technology. 
