@@ -1,4 +1,4 @@
-`# Intro
+# Intro
 Matching your customer’s expectations is a challenge. Today, being obsolete in the eyes of customers is easier than being contemporary. You just need to practice your daily business operations in ignorance. Running a business in the denial phase causes a loss of the company's credibility. So, what shall we do to remain relevant? Well! The theory of adaptability is still relevant in the age of digitalization. Businesses must adopt technologies that can enhance their relations, support them to make strategies, and streamline processes. One such software that can support them to achieve the goal is Customer Relationship Management (CRM) software. By understanding the pros and cons of CRM we can use it to satisfy the demands of customers in the best way possible. As we all know, "_A satisfied customer is the best business strategy of all"_. 
 
 Table of Content
@@ -75,6 +75,7 @@ The best feature of CRM is that it is user-friendly. you don't need to make extr
 Having duplicate data or outdated data in the system causes a real challenge for the organization. organization must pay extra attention to clearing all the irrelevant data at a regular time interval. this consumes lots of time and resources of the organization. 
 
 ### 2) Security issue
-Data leakage or data misuse is the biggest challenge in terms of handling CRM. Organizations must focus on important steps to ensure security-related concerns. 
-3) Data entry 
-
+Data leakage or data misuse is the biggest challenge in terms of handling CRM. Organizations must focus on important steps to ensure security-related concerns. Data breaches can turn out to be the biggest challenge. Since CRM systems store large amounts of data, if its security gets compromised then the company has to suffer a lot. All the sensitive information are stored in this system, like customer data, some financial data, sensitive data related to products, etc.
+ 
+### 3) Data entry 
+Manually entering data is a tough job. It is a time-consuming process and demands extra precautions. Accurate data entry is important for the CRM system to give correct results. Hence, any sort of mistake can cause a huge loss for the organization. Apart from this, all the data entry needs to be completed in a go. Breaking the flow may cause a lack of information. 
