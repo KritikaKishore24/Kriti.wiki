@@ -1,6 +1,8 @@
 # Intro
 Matching your customer’s expectations is a challenge. Today, being obsolete in the eyes of customers is easier than being contemporary. You just need to practice your daily business operations in ignorance. Running a business in the denial phase causes a loss of the company's credibility. So, what shall we do to remain relevant? Well! The theory of adaptability is still relevant in the age of digitalization. Businesses must adopt technologies that can enhance their relations, support them to make strategies, and streamline processes. One such software that can support them to achieve the goal is Customer Relationship Management (CRM) software. By understanding the pros and cons of CRM we can use it to satisfy the demands of customers in the best way possible. As we all know, "_A satisfied customer is the best business strategy of all"_. 
 
+[Selecthub product directory](https://www.selecthub.com/categories/)
+
 # Table of Content
 1. [What is CRM](#what-is-crm)
 2. [What are the types of CRM](#what-are-the-types-of-crm)
