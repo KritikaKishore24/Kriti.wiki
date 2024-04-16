@@ -21,7 +21,7 @@ The major function of CRM is to track the leads and deals. It adds all the infor
 Now to understand more about CRM, it's crucial to understand the types of CRM software. 
 There are majorly 4 types of CRM software 
 
-![Types of CRM](https://github.com/KritikaKishore24/Kriti/blob/main/Types%20of%20CRM.png)
+![Types of CRM](https://github.com/KritikaKishore24/Kriti/blob/main/Colorful%205%20Section%20Layer%20Cycle%20Diagram.png)
 
 ### 1) Operational CRM
 Apart from the standard procedure of CRM (keeping lead, and customer data), operational CRM emphasizes automation. It streamlines business procedures for better customer relationships.  
